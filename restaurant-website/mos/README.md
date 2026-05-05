@@ -20,4 +20,4 @@ A fictional Mediterranean bistro in Ruzafa, Valencia. The first end-to-end regen
 ## Caveats
 
 - This is a **fictional restaurant**. The address, menu, and stories are invented. The reservation and form integrations point to placeholder IDs and won't function.
-- The site was generated with `site_url` pointing to a local domain. Canonical URLs and the OG card reference that domain. For an accurate hosted version, the site needs a regeneration with `site_url: https://emiliocarrion.github.io/product-blueprints-examples/restaurant-website/mos/dist`.
+- The contact email (`hola@mos.example`) and Instagram handle (`instagram.com/mos.example`) use the `.example` reserved TLD on purpose — they are non-functional placeholders.
