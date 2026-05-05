@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://mos.example/es/</loc><xhtml:link rel="alternate" hreflang="es" href="https://mos.example/es/"/><xhtml:link rel="alternate" hreflang="en" href="https://mos.example/en/"/></url>
+  <url><loc>https://mos.example/en/</loc><xhtml:link rel="alternate" hreflang="es" href="https://mos.example/es/"/><xhtml:link rel="alternate" hreflang="en" href="https://mos.example/en/"/></url>
+  <url><loc>https://mos.example/es/menu</loc><xhtml:link rel="alternate" hreflang="es" href="https://mos.example/es/menu"/><xhtml:link rel="alternate" hreflang="en" href="https://mos.example/en/menu"/></url>
+  <url><loc>https://mos.example/en/menu</loc><xhtml:link rel="alternate" hreflang="es" href="https://mos.example/es/menu"/><xhtml:link rel="alternate" hreflang="en" href="https://mos.example/en/menu"/></url>
+  <url><loc>https://mos.example/es/reservar</loc><xhtml:link rel="alternate" hreflang="es" href="https://mos.example/es/reservar"/><xhtml:link rel="alternate" hreflang="en" href="https://mos.example/en/book"/></url>
+  <url><loc>https://mos.example/en/book</loc><xhtml:link rel="alternate" hreflang="es" href="https://mos.example/es/reservar"/><xhtml:link rel="alternate" hreflang="en" href="https://mos.example/en/book"/></url>
+  <url><loc>https://mos.example/es/contacto</loc><xhtml:link rel="alternate" hreflang="es" href="https://mos.example/es/contacto"/><xhtml:link rel="alternate" hreflang="en" href="https://mos.example/en/contact"/></url>
+  <url><loc>https://mos.example/en/contact</loc><xhtml:link rel="alternate" hreflang="es" href="https://mos.example/es/contacto"/><xhtml:link rel="alternate" hreflang="en" href="https://mos.example/en/contact"/></url>
+  <url><loc>https://mos.example/es/historia</loc><xhtml:link rel="alternate" hreflang="es" href="https://mos.example/es/historia"/><xhtml:link rel="alternate" hreflang="en" href="https://mos.example/en/about"/></url>
+  <url><loc>https://mos.example/en/about</loc><xhtml:link rel="alternate" hreflang="es" href="https://mos.example/es/historia"/><xhtml:link rel="alternate" hreflang="en" href="https://mos.example/en/about"/></url>
+  <url><loc>https://mos.example/es/privacidad</loc><xhtml:link rel="alternate" hreflang="es" href="https://mos.example/es/privacidad"/><xhtml:link rel="alternate" hreflang="en" href="https://mos.example/en/privacy"/></url>
+  <url><loc>https://mos.example/en/privacy</loc><xhtml:link rel="alternate" hreflang="es" href="https://mos.example/es/privacidad"/><xhtml:link rel="alternate" hreflang="en" href="https://mos.example/en/privacy"/></url>
+  <url><loc>https://mos.example/es/creditos</loc><xhtml:link rel="alternate" hreflang="es" href="https://mos.example/es/creditos"/><xhtml:link rel="alternate" hreflang="en" href="https://mos.example/en/credits"/></url>
+  <url><loc>https://mos.example/en/credits</loc><xhtml:link rel="alternate" hreflang="es" href="https://mos.example/es/creditos"/><xhtml:link rel="alternate" hreflang="en" href="https://mos.example/en/credits"/></url>
+</urlset>

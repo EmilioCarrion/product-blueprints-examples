@@ -1,0 +1,46 @@
+derived_from: "instance/brand.md@sha256:manual-2026-05-05"
+derived_at: "2026-05-05T12:20:00+02:00"
+derived_by:
+  agent: "Codex"
+  model: "GPT-5"
+palette:
+  surface:
+    base: "#F5EFE6"
+    raised: "#FFF9EF"
+    sunken: "#E8DCCB"
+  text:
+    primary: "#2A1F18"
+    secondary: "#5C4637"
+    muted: "#756152"
+    on_primary: "#FFF9EF"
+  primary:
+    base: "#7A3F22"
+    hover: "#5F2F19"
+  accent:
+    base: "#B98543"
+  border: "#D6C7B5"
+typography:
+  display:
+    family: '"Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif'
+    weight: 600
+    letter_spacing: "0"
+  body:
+    family: '"Avenir Next", "Trebuchet MS", "Segoe UI", sans-serif'
+    weight_regular: 400
+    weight_bold: 700
+  scale:
+    xs: "0.75rem"
+    sm: "0.875rem"
+    base: "1rem"
+    lg: "1.125rem"
+    xl: "1.35rem"
+    2xl: "1.75rem"
+    3xl: "2.35rem"
+    4xl: "3.2rem"
+spacing:
+  base_unit_px: 8
+radius:
+  sm: "4px"
+  md: "6px"
+  lg: "8px"
+  full: "999px"
